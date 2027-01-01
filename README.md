@@ -1,6 +1,6 @@
 # Лови волну! 107.1 FM
 
-**[Скачать для Windows x64 · ZIP · 3.0.0](https://github.com/dadayaoleja/LoviVolnu/releases/latest/download/LoviVolnu-Windows-x64.zip)**　·　[Версии и контрольные суммы](https://github.com/dadayaoleja/LoviVolnu/releases)
+**[Скачать для Windows x64 · ZIP · 3.0.1](https://github.com/dadayaoleja/LoviVolnu/releases/latest/download/LoviVolnu-Windows-x64.zip)**　·　[Версии и контрольные суммы](https://github.com/dadayaoleja/LoviVolnu/releases)
 
 [![Яра у машины на закате. Главное меню «Лови волну!»](art/air.png)](https://github.com/dadayaoleja/LoviVolnu/releases/latest)
 
